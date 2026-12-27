@@ -645,4 +645,4 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-\<p align="center">   \*\*Second Sight — Making the Visual World More Accessible.\*\* \</p>
+Second Sight — Making the Visual World More Accessible.
